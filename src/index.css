@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    background-color: #0d0e0c;
+  }
+
+  ::selection {
+    background-color: #c4a466;
+    color: #0d0e0c;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c4a466;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-body text-xs md:text-sm tracking-[0.28em] uppercase text-brass font-semibold;
+  }
+
+  .section-title {
+    @apply font-display text-4xl sm:text-5xl md:text-6xl leading-[1.05] text-ivory;
+  }
+
+  .section-pad {
+    @apply px-6 sm:px-10 lg:px-16 xl:px-24;
+  }
+
+  .hairline {
+    @apply border-t border-ivory/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-3 bg-brass text-obsidian font-body font-semibold text-sm tracking-wide px-7 py-3.5 rounded-sm transition-all duration-300 hover:bg-ivory;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-3 border border-ivory/25 text-ivory font-body font-semibold text-sm tracking-wide px-7 py-3.5 rounded-sm transition-all duration-300 hover:border-brass hover:text-brass;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+}
