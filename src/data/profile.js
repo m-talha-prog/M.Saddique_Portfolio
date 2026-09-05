@@ -16,7 +16,7 @@ export const heroDescription =
   "Over two decades of practical experience in poultry production, breeder management, flock health, biosecurity and performance optimization.";
 
 export const authorityMetrics = [
-  { value: "20+", label: "Years of Experience" },
+  { value: "25+", label: "Years of Experience" },
   { value: "DVM", label: "Veterinary Medicine" },
   { value: "Poultry", label: "Production & Health" },
   { value: "Breeder", label: "Management" },
@@ -96,43 +96,43 @@ export const careerJourney = [
     period: "2000 — 2002",
     role: "Assistant Farm Manager",
     company: "Sadiq Group",
-    location: "",
+    location: "Nankana Sahib",
   },
   {
     period: "2002 — 2003",
     role: "Assistant Farm Manager",
     company: "Hi-Tech Aqua Feed",
-    location: "",
+    location: "Nankana Sahib",
   },
   {
     period: "2003 — 2021",
     role: "Farm Manager",
     company: "Sadiq Group",
-    location: "Nankana Sahib / Sheikhupura District",
+    location: "Khanqah Dogran / Sheikhupura District",
   },
   {
     period: "2021 — 2023",
     role: "Area Production Manager",
     company: "Zubair Feeds (Pvt) Ltd",
-    location: "Bahawalpur",
+    location: "Sheikupura Region",
   },
   {
     period: "2023 — 2024",
     role: "Area Production Manager — Broiler",
     company: "Salva Feed Mills (Pvt)",
-    location: "Rawalpindi",
+    location: "Okara",
   },
   {
     period: "2024 — 2025",
     role: "GM Production",
     company: "Afzal Breeder Farms",
-    location: "Okara",
+    location: "Bahawalpur",
   },
   {
     period: "2025 — Present",
     role: "Senior Farm Manager",
     company: "Zubair Feeds (Pvt) Ltd",
-    location: "",
+    location: "Chakri",
   },
 ];
 
@@ -162,7 +162,7 @@ export const aboutParagraphs = [
 
 export const dataApproachFlow = ["Health", "Nutrition", "Growth", "Efficiency"];
 
-export const languages = ["English", "Urdu", "Hindi", "Punjabi"];
+export const languages = ["English", "Urdu", "Punjabi"];
 
 export const navLinks = [
   { label: "Home", href: "#home" },

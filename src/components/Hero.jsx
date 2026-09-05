@@ -98,7 +98,7 @@ export default function Hero() {
             </div>
 
             <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 lg:left-6 lg:translate-x-0 bg-charcoal/90 backdrop-blur-md border border-brass/20 rounded-lg px-5 py-3 text-center lg:text-left shadow-xl">
-              <p className="font-display text-2xl text-brass leading-none">20+</p>
+              <p className="font-display text-2xl text-brass leading-none">25+</p>
               <p className="text-[0.65rem] tracking-[0.18em] uppercase text-ivory/60 mt-1">
                 Years in Poultry
               </p>
